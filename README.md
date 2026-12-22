@@ -83,3 +83,12 @@ external AI processing
   </tbody>
 </table>
 
+**Licensing**
+
+MUSE uses a multi-license open-source model
+
+| Material | License |
+|---|---|
+| Software and firmware | [MIT](LICENSE) |
+| Original hardware designs | [CERN-OHL-P-2.0](licenses/HARDWARE.txt) |
+| Original documentation | [CC BY 4.0](licenses/DOCUMENTATION.txt) |
