@@ -20,7 +20,7 @@ The engineering journal provides a chronological record of:
 
 | Entry | Title | Date |
 |---|---|---|
-| 001 | Project Inception | 2026-12-21 |
+| 001 | Project Inception | 12-21-2026 |
 
 **Entry Format**
 
