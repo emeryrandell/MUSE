@@ -14,7 +14,8 @@ MUSE intends to be an open-source, pocket-sized personal intelligence system des
 
 **Objectives**
 develop a compact, portable and expressive AI device
-design original enclosure and supporting electronics\enable natural voice-based interaction
+design original enclosure and supporting electronics 
+enable natural voice-based interaction
 implement persistent , user-controlled memory
 provide proactive assistance through scheduled task and notifications
 
@@ -32,14 +33,54 @@ custom enclosure
 external AI processing
 
 **Repository**
-Diectory          Description
-hardware/         Mechanical and electrical engineering files
-firmware/         Embedded device software
-backend/          Artificial intelligence and supporting services
-desktop/          Desktop integration software
-simulator/        Interactive virtual device
-docs/             Technical documentation
-journal/          Engineering developmental journal
-assests/          branding, renders and media
-tests/            validation and testing
-funding/          funding docs and bill of materials
+<table>
+  <thead>
+    <tr>
+      <th align="left">Directory</th>
+      <th align="left">Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>hardware/</code></td>
+      <td>Mechanical and electrical engineering files</td>
+    </tr>
+    <tr>
+      <td><code>firmware/</code></td>
+      <td>Embedded device software</td>
+    </tr>
+    <tr>
+      <td><code>backend/</code></td>
+      <td>Artificial intelligence and supporting services</td>
+    </tr>
+    <tr>
+      <td><code>desktop/</code></td>
+      <td>Desktop integration software</td>
+    </tr>
+    <tr>
+      <td><code>simulator/</code></td>
+      <td>Interactive virtual device</td>
+    </tr>
+    <tr>
+      <td><code>docs/</code></td>
+      <td>Technical documentation</td>
+    </tr>
+    <tr>
+      <td><code>journal/</code></td>
+      <td>Engineering developmental journal</td>
+    </tr>
+    <tr>
+      <td><code>assets/</code></td>
+      <td>Branding, renders and media</td>
+    </tr>
+    <tr>
+      <td><code>tests/</code></td>
+      <td>Validation and testing</td>
+    </tr>
+    <tr>
+      <td><code>funding/</code></td>
+      <td>Funding docs and bill of materials</td>
+    </tr>
+  </tbody>
+</table>
+
